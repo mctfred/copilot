@@ -1,4 +1,6 @@
 # What is the Model Context Protocol?
 
-In November 2024, Anthropic uncovered the Model Context Protocol as an open standard, open-source framework to the world. Model Context Protocol standardize the way artificial intelligence systems to integrate and to share data with external tools, systems, data source, and more. And it also provides an universal interface for reading files, executing functions, and ahndling contextual prompts.
+In November 2024, Anthropic uncovered the Model Context Protocol as an open standard, open-source framework to the world.
+Model Context Protocol standardize the way artificial intelligence systems to integrate and to share data with external tools, systems, data source, and more.
+And it also provides an universal interface for reading files, executing functions, and ahndling contextual prompts.
 
